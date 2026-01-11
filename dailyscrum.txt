@@ -1,0 +1,323 @@
+21/6/2019
+Yasmeen Boules
+
+2. To do until next Scrum:
+
+*regarding to project proposal
+ 
+ -create mockups to merge features in similar websits we saw in brian storming
+ -Design database tabels and relationships in myphpAdmin
+ 
+3. Need assistance / figure things out
+   -handleing sellers items
+
+
+21/6/2019
+Hang Ruan
+
+-Listing project proposal
+
+
+
+
+2019-06-22
+Hang Ruan
+1. Done since last scrum:
+- database design 
+- project description
+- configure and initial project
+
+2. To do until next Scrum:
+- create the user login twig
+- create the user registration twig
+
+3. Need assistance / figure things out
+design the webpage, html coding
+
+2019-06-22
+Yasmeen Boules
+
+1. Done since last scrum:
+ -created mockups to merge features in similar websits we saw in brian storming
+ -Designed database tabels and relationships in myphpAdmin
+
+2. To do until next Scrum:
+ -begin to implement homepage
+
+3. Need assistance / figure things out
+ -how to use bootstrap within php files
+ 
+ 2019-06-23
+ Hang Ruan
+1. Done since last scrum:
+-login page design
+-regiser page design
+-import database to domain
+
+2. To do until next Scrum:
+- need to modify database table some fields
+- php coding to make user login and regiser functionning
+
+3. Need assistance / figure things out
+implement js, bootstrap, and third party libaray.
+
+2019-06-23
+Yasmeen Boules
+
+1. Done since last scrum:
+ -homepage layout using bootstrap
+
+2. To do until next Scrum:
+ - Add/Edit item
+
+3. Need assistance / figure things out
+ -how to filter images by category, size, color from database
+ 
+ 2019-06-24
+ Yasmeen Boules
+
+1. Done since last scrum:
+- startup admin coding
+- Add/Edit items twig template
+-get method Add/Edit items coding
+
+2. To do until next Scrum:
+ - finish admin part
+
+3. Need assistance / figure things out
+ -how to upload images from file
+ 
+ 2019-06-24
+Hang Ruang
+
+1. Done since last scrum:
+ - user can register/login 
+
+2. To do until next Scrum:
+ - redesign homepage(index.html.twig)
+ - consider todo shopping page(second page)
+
+3. Need assistance / figure things out
+ - put html in twig block
+
+ 2019-06-25
+ Yasmeen Boules
+
+1. Done since last scrum:
+- Add/Edit items missing image
+- Add/Edit category missing image
+
+2. To do until next Scrum:
+  - include image in both categories
+  - upload image from db
+
+3. Need assistance / figure things out
+ -how to use colors picker in nice way not dialog box
+
+Hang Ruang
+
+1. Done since last scrum:
+ - finish homepage design
+
+2. To do until next Scrum:
+ - design shopping page and show items from database
+
+3. Need assistance / figure things out
+ - get image from database and put in html.twig block
+
+2019-06-26
+
+Hang Ruang
+1. Done since last scrum:
+ - Done shop page design and can load data (item list from database)
+
+2. To do until next Scrum:
+ - make homepage latest items loaded from database
+ - if have time, try to coding on single product page.
+
+3. Need assistance / figure things out
+ - how to put item in cart
+
+
+2019-06-26
+ Yasmeen Boules
+
+1. Done since last scrum:
+    - database modified
+    - Add/Edit coding items include image
+    - Add/Edit category
+    - Add/Edit image
+
+2. To do until next Scrum:
+  finish the admin part
+
+3. Need assistance / figure things out
+ -how to read selected option from user
+ 
+ 2019-06-27
+ Yasmeen Boules
+
+1. Done since last scrum:
+    almost finished admin part one littel thing, how to keep image info in case of edit
+	add/edit/delete/list items/categories done need to be tested
+2. To do until next Scrum:
+  coding, design add to cart 
+
+3. Need assistance / figure things out
+ -understatnd how the code of add to cart works
+
+Hang Ruang
+1. Done since last scrum:
+ - hide/show admin menu at homepage.
+ - done database connection with home page and shop page
+
+2. To do until next Scrum:
+ - continue design the item detail page
+ - to implement the "put in cart" coding
+
+3. Need assistance / figure things out
+ - review ajax function
+ 
+ 2019-06-28
+ Yasmeen Boules
+
+1. Done since last scrum:
+    coding, design add to cart and item details twig
+2. To do until next Scrum:
+  testing add to cart
+
+3. Need assistance / figure things out
+ 
+
+
+201-06-28
+ Hang Ruang
+1. Done since last scrum:
+ - design item detail page.
+ 
+
+2. To do until next Scrum:
+ - connect item detail page with database
+ - design payment page
+
+3. Need assistance / figure things out
+ - to realize payment function when user click payment button 
+ 
+2019-06-29
+ Yasmeen Boules
+
+1. Done since last scrum:
+    testing add to cart
+2. To do until next Scrum:
+  coding order
+
+3. Need assistance / figure things out
+
+   2019-06-29
+ Hang Ruang
+1. Done since last scrum:
+ - connect database with detail page.
+ - 
+ 
+2. To do until next Scrum:
+ - try facebook login
+ - try different language support
+ - add hello message for login user
+
+3. Need assistance / figure things out
+ - facebook login
+ 
+   2019-06-30
+ Hang Ruang
+1. Done since last scrum:
+ - language support option
+- add hello message for login user
+- remove login successful, register successful, logout successful page.
+ 
+2. To do until next Scrum:
+ - try facebook login
+  - some design modification
+  -facebook login
+  -pagination
+
+
+3. Need assistance / figure things out
+ - facebook login
+ 
+
+2019-06-30
+ Yasmeen Boules
+
+1. Done since last scrum:
+    design add to cart twig and 
+2. To do until next Scrum:
+  testing add to cart and fixing err
+
+3. Need assistance / figure things out
+
+2019-07-01
+ Yasmeen Boules
+
+1. Done since last scrum:
+    testing add to cart and fixing err
+2. To do until next Scrum:
+  coding and design order pages
+
+3. Need assistance / figure things out
+
+    2019-07-01
+ Hang Ruang
+1. Done since last scrum:
+ - shop page pagination
+- done item details page 
+- add search bar in item detail page
+ 
+2. To do until next Scrum:
+ - facebook log
+  - add link to cart
+
+
+3. Need assistance / figure things out
+ - facebook login still has problem 
+ 
+     2019-07-02
+ Hang Ruang
+1. Done since last scrum:
+- add search bar in item detail
+- test facebook login
+ 
+2. To do until next Scrum:
+ - facebook loging failed for security reason.
+- prepare presentation, make slides
+
+
+3. Need assistance / figure things out
+ - add security for our website. to enforce https
+
+2019-07-02
+ Yasmeen Boules
+
+1. Done since last scrum:
+   coding and design order pages
+2. To do until next Scrum:
+    testing the whole project
+    prepare presentation for the project
+
+2019-07-03
+ Yasmeen Boules
+
+1. Done since last scrum:
+   testing the whole project
+    prepare presentation for the project
+2. To do until next Scrum:
+    add new code to link all pages
+   modify a little bit the design
+
+ Hang Ruang
+1. Done since last scrum:
+- prepare for presentation
+- as tester to test whole web page.
+
+
+
+

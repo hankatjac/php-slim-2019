@@ -1,0 +1,12 @@
+{% extends "master.html.twig" %}
+{% block title %}Delete{% endblock %}
+{% block content  %}  
+    <p>Are you sure you want to delete the following item?</p>
+    <p>{{item.id}}: {{item.name}} at {{item.price}}</p>
+    <div>{{item.description}}</div>
+    <button style="margin-right:20px" onclick="window.location='/admin/items/list'">Cancel</button>
+    <form style="displaty:inline" method="post" action="/admin/items/delete/{{item.id}}">
+        <input type="hidden" name="confirmed" value="true">
+        <input type="submit" value="Delete imediately">
+   
+ {% endblock content %}

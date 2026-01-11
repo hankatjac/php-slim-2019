@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css">
+        <script src="https://code.jquery.com/jquery.min.js"></script>
+        <script src="http://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+
+
+        <script type="text/javascript">
+            function googleTranslateElementInit() {
+                new google.translate.TranslateElement({pageLanguage: 'en', includedLanguages: 'fr,en', layout: google.translate.TranslateElement.InlineLayout.SIMPLE, autoDisplay: false}, 'google_translate_element');
+            }
+        </script>
+
+        <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+        <link href='http://fonts.googleapis.com/css?family=Titillium+Web:400,200,300,700,600' rel='stylesheet' type='text/css'>
+        <link href='http://fonts.googleapis.com/css?family=Roboto+Condensed:400,700,300' rel='stylesheet' type='text/css'>
+        <link href='http://fonts.googleapis.com/css?family=Raleway:400,100' rel='stylesheet' type='text/css'>
+
+
+        <!-- Font Awesome -->
+        <link rel="stylesheet" href="/css/font-awesome.min.css">
+
+        <!-- Custom CSS -->
+        <link rel="stylesheet" href="/css/owl.carousel.css">
+        <link rel="stylesheet" href="/css/style.css">
+        <link rel="stylesheet" href="/css/responsive.css">
+        <title>{% block title %}{% endblock %}</title>
+
+        {% block headAdd %}
+        {% endblock %}
+
+    </head>
+    <body>
+        <div id="signUpPage" class="header-area">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-8">
+                        <div class="user-menu">
+                            <ul>
+                                {% if sessionUser %}
+                                    <li><i class="fa fa-user"></i> Hello: {{sessionUser.firstname}}</li>
+                                    {% else %}
+                                    <li><i class="fa fa-heart"></i> Please login or Register</li>
+                                    {% endif %}
+
+
+                                <li><a href="/register"><i class="fa fa-user"></i> Register</a></li>
+                                <li><a href="/login"><i class="fa fa-user"></i> Login</a></li>
+
+                                <li><a href="/cart"><i class="fa fa-user"></i> My Cart</a></li>
+                                <li><a href=""><i class="fa fa-user"></i> Checkout</a></li> 
+
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div style="margin-top: 10px">
+                            <ul class="list-unstyled list-inline">
+                                <li id="google_translate_element">
+
+                                </li>
+                                {% if sessionUser.role == 'admin' %}
+                                    <li><a href="/admin/items/list"><i class="fa fa-user"></i> Admin</a></li> 
+                                    {% endif %}
+                                <li><a href="/logout"><i class="fa fa-user"></i> Log out</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> <!-- End header area -->
+
+        <div class="site-branding-area">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-6">
+                        <div class="logo">
+                            <h1><a href="/"><img src="/img/logo.png"></a></h1>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6">
+                        <div class="shopping-item">
+                            <a href="/cart">Cart - <span class="cart-amunt"></span> <i class="fa fa-shopping-cart"></i> <span class="product-count"></span></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> <!-- End site branding area -->
+
+        <div class="mainmenu-area">
+            <div class="container">
+                <div class="row">
+                    <div class="navbar-header">
+                        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                            <span class="sr-only">Toggle navigation</span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                        </button>
+                    </div>
+                    {% if sessionUser.role != 'admin' %}
+                        <div class="navbar-collapse collapse">
+                            <ul class="nav navbar-nav">
+                                <li><a href="/">Home</a></li>
+                                <li><a href="/shop">Shop</a></li>
+                                <li><a href="/cart">Cart</a></li>
+                                <li><a href="">Checkout</a></li>
+                                <li><a a href="#categories">Category</a></li>
+
+                            </ul>
+                        </div>  
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+
+        {% block content %}
+        {% endblock %}
+
+        <div class="footer-top-area">
+            <div class="zigzag-bottom"></div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3 col-sm-6">
+                        <div class="footer-about-us">
+                            <h2>L<span>ook</span></h2>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perferendis sunt id doloribus vero quam laborum quas alias dolores blanditiis iusto consequatur, modi aliquid eveniet eligendi iure eaque ipsam iste, pariatur omnis sint! Suscipit, debitis. </p>
+                            <a href="#">Contact us</a>
+                            <div class="footer-social">
+                                <a href="#" target="_blank"><i class="fa fa-facebook"></i></a>
+                                <a href="#" target="_blank"><i class="fa fa-twitter"></i></a>
+                                <a href="#" target="_blank"><i class="fa fa-youtube"></i></a>
+                                <a href="#" target="_blank"><i class="fa fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-sm-6">
+                        <div class="footer-menu">
+                            <h2 class="footer-wid-title">User Navigation </h2>
+                            <ul>
+                                <li><a href="#">My account</a></li>
+                                <li><a href="#">Order history</a></li>
+                                <li><a href="#">Wishlist</a></li>
+                                <li><a href="#">Vendor contact</a></li>
+                                <li><a href="/">Front page</a></li>
+                            </ul>                        
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-sm-6">
+                        <div class="footer-menu">
+                            <h2 id="categories" class="footer-wid-title">Categories</h2>
+                            <ul>
+                                <li><a href="#">Clothing</a></li>
+                                <li><a href="#">Shoes</a></li>
+                                <li><a href="#">Beauty</a></li>
+                                <li><a href="#">Sport fan Clothing</a></li>
+                                <li><a href="#">Handbags & Accessories</a></li>
+                            </ul>                        
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-sm-6">
+                        <div class="footer-newsletter">
+                            <h2 class="footer-wid-title">Newsletter</h2>
+                            <p>Sign up to our newsletter and get exclusive deals you wont find anywhere else straight to your inbox!</p>
+                            <div class="newsletter-form">
+                                <form action="#">
+                                    <input type="email" placeholder="Type your email">
+                                    <input type="submit" value="Subscribe">
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> <!-- End footer top area -->
+
+        <div class="footer-bottom-area">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-8">
+                        <div class="copyright">
+                            <p>&copy; 2019 LookFashion. All Rights Reserved. </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="footer-card-icon">
+                            <i class="fa fa-cc-discover"></i>
+                            <i class="fa fa-cc-mastercard"></i>
+                            <i class="fa fa-cc-paypal"></i>
+                            <i class="fa fa-cc-visa"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> <!-- End footer bottom area -->
+        <footer class="container-fluid text-center">
+            <a href="#signUpPage" title="To Top">
+                <span class="glyphicon glyphicon-chevron-up"></span>
+            </a>
+            <p>look.ipd17.com</p>		
+        </footer>
+
+        <!-- jQuery sticky menu -->
+        <script src="/js/owl.carousel.min.js"></script>
+        <script src="/js/jquery.sticky.js"></script>
+
+        <!-- jQuery easing -->
+        <script src="/js/jquery.easing.1.3.min.js"></script>
+
+        <!-- Main Script -->
+        <script src="/js/main.js"></script>
+
+        <!-- Slider -->
+        <script type="text/javascript" src="/js/bxslider.min.js"></script>
+        <script type="text/javascript" src="/js/script.slider.js"></script>
+    </body>
+</html>
